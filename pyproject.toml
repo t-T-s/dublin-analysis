@@ -1,0 +1,27 @@
+[project]
+name = "dublin-analysis"
+version = "0.1.0"
+description = "Recorded crime and rental analysis for Dublin, Kildare and Meath"
+requires-python = ">=3.13"
+
+# The API package lives at api/dublin_analysis, so tell the build backend where it is.
+[tool.setuptools.packages.find]
+where = ["api"]
+include = ["dublin_analysis*"]
+
+# Central tool config: with pythonpath set here, tests need no sys.path hacks.
+[tool.pytest.ini_options]
+testpaths = ["api/tests"]
+pythonpath = ["api"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["api"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "C4"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dublin_analysis"]

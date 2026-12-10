@@ -1,0 +1,12 @@
+﻿# Runtime
+fastapi==0.121.2
+uvicorn[standard]==0.40.0
+pydantic==2.12.4
+pydantic-settings==2.13.0
+httpx==0.28.1
+python-dotenv==1.2.1
+
+# ETL / data
+pandas==2.3.3
+shapely==2.1.2
+tenacity==9.1.2

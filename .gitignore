@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+*.local
+.vite/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+
+# Data (regenerate with api/scripts/*)
+data/raw/
+data/tiles/
+data/processed/*.sqlite
+data/processed/*.sqlite-journal
+data/processed/*.geojson
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

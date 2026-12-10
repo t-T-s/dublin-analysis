@@ -1,0 +1,5 @@
+# Development-only. Install after api/requirements.txt.
+-r requirements.txt
+
+pytest==9.0.1
+ruff==0.14.6

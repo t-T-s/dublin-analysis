@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    // vite.config.ts runs in Node, so it needs Node's types, while src/ must not
+    // pull them in (they would shadow the DOM globals).
+    "types": ["node", "vite/client"]
+  },
+  "include": ["vite.config.ts"]
+}
